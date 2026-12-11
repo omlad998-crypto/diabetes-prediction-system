@@ -86,3 +86,14 @@ This application is developed for educational purposes only. Its predictions are
 **Om Lad**
 
 GitHub: https://github.com/omlad998-crypto
+
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction.png)
+
+### Model Comparison
+![Model Comparison](screenshots/comparison.png)
